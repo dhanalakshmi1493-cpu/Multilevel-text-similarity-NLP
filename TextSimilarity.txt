@@ -1,0 +1,112 @@
+# Multi-Level Text Similarity Analysis using NLP Techniques and Transformer Models
+Developed by:Dhanalakshmi T,AI Generalist,iPEC Solutions Pvt.ltd, Bangalore
+
+## 📌 Overview
+
+This project implements a comprehensive text similarity system that analyzes similarity at three levels: word, sentence, and document. It combines traditional NLP techniques with advanced transformer-based models to capture both lexical and semantic relationships.
+
+The system evaluates multiple similarity methods and builds a unified pipeline that automatically selects the appropriate technique based on input text.
+
+---
+
+## 🎯 Objectives
+
+* Compute word-level similarity using edit distance, WordNet, and word embeddings
+* Measure sentence similarity using Jaccard, TF-IDF, and SBERT embeddings
+* Perform document similarity using TF-IDF and Doc2Vec
+* Build an intelligent pipeline for automatic similarity detection
+
+---
+
+## 🚀 Key Features
+
+* Multi-level similarity analysis (word, sentence, document)
+* Comparison of lexical and semantic methods
+* Transformer-based semantic understanding using SBERT
+* Cosine similarity-based scoring
+* Automated TextSimilarityPipeline with level detection
+* Visualization using heatmaps for better interpretation
+
+---
+
+## 🧠 Techniques Implemented
+
+### 🔹 Word-Level Similarity
+
+* Edit Distance (Levenshtein)
+* WordNet Path Similarity
+* Word Embeddings (spaCy / GloVe)
+
+### 🔹 Sentence-Level Similarity
+
+* Jaccard Similarity
+* TF-IDF + Cosine Similarity
+* SBERT (Sentence Transformers)
+
+### 🔹 Document-Level Similarity
+
+* TF-IDF Cosine Similarity
+* Doc2Vec (Gensim)
+* SBERT Semantic Search (Bonus)
+
+---
+
+## ⚙️ Installation
+
+```bash
+pip install nltk spacy scikit-learn sentence-transformers gensim numpy pandas matplotlib seaborn
+python -m spacy download en_core_web_md
+python -m nltk.downloader wordnet omw-1.4 punkt
+```
+
+---
+
+## ▶️ Usage
+
+Run the notebook or Python script to:
+
+* Compute similarity scores
+* Generate similarity matrices
+* Visualize heatmaps
+* Perform semantic search
+
+---
+
+## 📊 Output
+
+* Word similarity comparison table
+* Sentence similarity matrices
+* Document similarity matrices
+* Heatmaps for visualization
+* Semantic search results
+
+---
+
+## 🔍 Project Highlights
+
+* Integrated multiple NLP techniques in a single system
+* Compared traditional vs transformer-based approaches
+* Designed a reusable TextSimilarityPipeline class
+* Achieved context-aware similarity detection
+
+---
+
+## 📈 Applications
+
+* Plagiarism detection systems
+* Semantic search engines
+* Chatbot intent matching
+* Document clustering
+* Recommendation systems
+
+---
+
+## 📚 Future Enhancements
+
+* Deploy as a web application (Streamlit/Flask)
+* Integrate vector databases (FAISS)
+* Add multilingual support
+* Fine-tune transformer models on domain-specific data
+
+---
+
